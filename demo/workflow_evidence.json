@@ -1,0 +1,281 @@
+{
+  "submissions": {
+    "high_ai_case": {
+      "http_status": 201,
+      "response": {
+        "ai_likelihood": 0.7231,
+        "appeal_reasoning": null,
+        "attribution": "likely_ai",
+        "confidence": 0.7231,
+        "content_id": "60e9e9e0-e2e4-4f23-90de-7d0f54efb737",
+        "created_at": "2026-07-01T01:34:14.816Z",
+        "creator_id": "creator-ai",
+        "signals": [
+          {
+            "explanation": "Found 8 formulaic phrase(s), 1 balanced framing pattern(s), and 0 personal/casual marker(s).",
+            "metrics": {
+              "balanced_patterns": [
+                "while/equally"
+              ],
+              "casual_markers": [],
+              "contractions": 0,
+              "personal_markers": [],
+              "template_markers": [
+                "it is important to note",
+                "furthermore",
+                "stakeholders",
+                "paradigm shift",
+                "transformative",
+                "ethical implications",
+                "responsible deployment",
+                "various sectors"
+              ]
+            },
+            "name": "semantic_template",
+            "score": 0.9
+          },
+          {
+            "explanation": "Sentence-length uniformity is 0.53; vocabulary diversity is 0.88; expressive punctuation/casing count is 1.",
+            "metrics": {
+              "contractions": 0,
+              "expressive_punctuation_or_caps": 1,
+              "sentence_count": 3,
+              "sentence_length_cv": 0.379,
+              "sentence_length_mean": 14.333,
+              "short_text_adjusted": false,
+              "type_token_ratio": 0.884,
+              "word_count": 43
+            },
+            "name": "stylometric_uniformity",
+            "score": 0.5704
+          },
+          {
+            "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 1 formal connective occurrence(s).",
+            "metrics": {
+              "formal_connectives": 1,
+              "repeated_content_words": 0,
+              "repeated_sentence_starts": 0,
+              "repeated_trigrams": 0,
+              "repetition_density": 0.0,
+              "short_text_adjusted": false
+            },
+            "name": "predictability_repetition",
+            "score": 0.27
+          }
+        ],
+        "status": "classified",
+        "text": "Artificial intelligence represents a transformative paradigm shift in modern society. It is important to note that while the benefits of AI are numerous, it is equally essential to consider the ethical implications. Furthermore, stakeholders across various sectors must collaborate to ensure responsible deployment.",
+        "transparency_label": "AI authorship likely: Multiple writing patterns resemble AI-generated text. This is an estimate, not proof, and the creator can appeal.",
+        "updated_at": "2026-07-01T01:34:14.816Z"
+      }
+    },
+    "high_human_case": {
+      "http_status": 201,
+      "response": {
+        "ai_likelihood": 0.1109,
+        "appeal_reasoning": null,
+        "attribution": "likely_human",
+        "confidence": 0.8891,
+        "content_id": "8fd3baf6-73e2-4d9b-a055-00e537105491",
+        "created_at": "2026-07-01T01:34:14.817Z",
+        "creator_id": "creator-human",
+        "signals": [
+          {
+            "explanation": "Found 0 formulaic phrase(s), 0 balanced framing pattern(s), and 9 personal/casual marker(s).",
+            "metrics": {
+              "balanced_patterns": [],
+              "casual_markers": [
+                "ok so",
+                "way too",
+                "honestly?"
+              ],
+              "contractions": 1,
+              "personal_markers": [
+                "i",
+                "my",
+                "me",
+                "honestly",
+                "my friend",
+                "downtown"
+              ],
+              "template_markers": []
+            },
+            "name": "semantic_template",
+            "score": 0.0
+          },
+          {
+            "explanation": "Sentence-length uniformity is 0.24; vocabulary diversity is 0.87; expressive punctuation/casing count is 2.",
+            "metrics": {
+              "contractions": 1,
+              "expressive_punctuation_or_caps": 2,
+              "sentence_count": 5,
+              "sentence_length_cv": 0.611,
+              "sentence_length_mean": 11,
+              "short_text_adjusted": false,
+              "type_token_ratio": 0.873,
+              "word_count": 55
+            },
+            "name": "stylometric_uniformity",
+            "score": 0.3235
+          },
+          {
+            "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 0 formal connective occurrence(s).",
+            "metrics": {
+              "formal_connectives": 0,
+              "repeated_content_words": 0,
+              "repeated_sentence_starts": 0,
+              "repeated_trigrams": 0,
+              "repetition_density": 0.0,
+              "short_text_adjusted": false
+            },
+            "name": "predictability_repetition",
+            "score": 0.2
+          }
+        ],
+        "status": "classified",
+        "text": "ok so i finally tried that new ramen place downtown and honestly? underwhelming. the broth was fine but they put WAY too much sodium in it and i was thirsty for like three hours after. my friend got the spicy version and said it was better. probably won't go back unless someone drags me there",
+        "transparency_label": "Human authorship likely: The writing shows varied, personal patterns more often associated with human work. This is an estimate, not proof.",
+        "updated_at": "2026-07-01T01:34:14.817Z"
+      }
+    },
+    "lower_confidence_case": {
+      "http_status": 201,
+      "response": {
+        "ai_likelihood": 0.45,
+        "appeal_reasoning": null,
+        "attribution": "uncertain",
+        "confidence": 0.55,
+        "content_id": "0e36f917-45b8-4d5a-854c-dd4f74a4cf51",
+        "created_at": "2026-07-01T01:34:14.818Z",
+        "creator_id": "creator-formal",
+        "signals": [
+          {
+            "explanation": "Found 0 formulaic phrase(s), 0 balanced framing pattern(s), and 0 personal/casual marker(s).",
+            "metrics": {
+              "balanced_patterns": [],
+              "casual_markers": [],
+              "contractions": 0,
+              "personal_markers": [],
+              "template_markers": []
+            },
+            "name": "semantic_template",
+            "score": 0.42
+          },
+          {
+            "explanation": "Sentence-length uniformity is 0.68; vocabulary diversity is 0.86; expressive punctuation/casing count is 0.",
+            "metrics": {
+              "contractions": 0,
+              "expressive_punctuation_or_caps": 0,
+              "sentence_count": 2,
+              "sentence_length_cv": 0.256,
+              "sentence_length_mean": 21.5,
+              "short_text_adjusted": false,
+              "type_token_ratio": 0.86,
+              "word_count": 43
+            },
+            "name": "stylometric_uniformity",
+            "score": 0.6721
+          },
+          {
+            "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 0 formal connective occurrence(s).",
+            "metrics": {
+              "formal_connectives": 0,
+              "repeated_content_words": 0,
+              "repeated_sentence_starts": 0,
+              "repeated_trigrams": 0,
+              "repetition_density": 0.0,
+              "short_text_adjusted": false
+            },
+            "name": "predictability_repetition",
+            "score": 0.2
+          }
+        ],
+        "status": "classified",
+        "text": "The relationship between monetary policy and asset price inflation has been extensively studied in the literature. Central banks face a fundamental tension between their mandate for price stability and the unintended consequences of prolonged low interest rates on equity and real estate valuations.",
+        "transparency_label": "Authorship unclear: The available signals disagree or are not strong enough to determine whether AI was involved. Treat this work as unverified.",
+        "updated_at": "2026-07-01T01:34:14.818Z"
+      }
+    }
+  },
+  "appeal": {
+    "http_status": 201,
+    "response": {
+      "appeal_received": true,
+      "content_id": "60e9e9e0-e2e4-4f23-90de-7d0f54efb737",
+      "creator_reasoning": "I wrote this formal paragraph myself and can provide revision history from my editor.",
+      "message": "Appeal received. The attribution decision is now under human review.",
+      "status": "under_review"
+    }
+  },
+  "appeals_queue": {
+    "appeals": [
+      {
+        "ai_likelihood": 0.7231,
+        "appeal_reasoning": "I wrote this formal paragraph myself and can provide revision history from my editor.",
+        "attribution": "likely_ai",
+        "confidence": 0.7231,
+        "content_id": "60e9e9e0-e2e4-4f23-90de-7d0f54efb737",
+        "created_at": "2026-07-01T01:34:14.816Z",
+        "creator_id": "creator-ai",
+        "signals": [
+          {
+            "explanation": "Found 8 formulaic phrase(s), 1 balanced framing pattern(s), and 0 personal/casual marker(s).",
+            "metrics": {
+              "balanced_patterns": [
+                "while/equally"
+              ],
+              "casual_markers": [],
+              "contractions": 0,
+              "personal_markers": [],
+              "template_markers": [
+                "it is important to note",
+                "furthermore",
+                "stakeholders",
+                "paradigm shift",
+                "transformative",
+                "ethical implications",
+                "responsible deployment",
+                "various sectors"
+              ]
+            },
+            "name": "semantic_template",
+            "score": 0.9
+          },
+          {
+            "explanation": "Sentence-length uniformity is 0.53; vocabulary diversity is 0.88; expressive punctuation/casing count is 1.",
+            "metrics": {
+              "contractions": 0,
+              "expressive_punctuation_or_caps": 1,
+              "sentence_count": 3,
+              "sentence_length_cv": 0.379,
+              "sentence_length_mean": 14.333,
+              "short_text_adjusted": false,
+              "type_token_ratio": 0.884,
+              "word_count": 43
+            },
+            "name": "stylometric_uniformity",
+            "score": 0.5704
+          },
+          {
+            "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 1 formal connective occurrence(s).",
+            "metrics": {
+              "formal_connectives": 1,
+              "repeated_content_words": 0,
+              "repeated_sentence_starts": 0,
+              "repeated_trigrams": 0,
+              "repetition_density": 0.0,
+              "short_text_adjusted": false
+            },
+            "name": "predictability_repetition",
+            "score": 0.27
+          }
+        ],
+        "status": "under_review",
+        "text": "Artificial intelligence represents a transformative paradigm shift in modern society. It is important to note that while the benefits of AI are numerous, it is equally essential to consider the ethical implications. Furthermore, stakeholders across various sectors must collaborate to ensure responsible deployment.",
+        "transparency_label": "AI authorship likely: Multiple writing patterns resemble AI-generated text. This is an estimate, not proof, and the creator can appeal.",
+        "updated_at": "2026-07-01T01:34:14.819Z"
+      }
+    ],
+    "count": 1
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "count": 4,
+  "entries": [
+    {
+      "ai_likelihood": 0.7231,
+      "appeal_reasoning": "I wrote this formal paragraph myself and can provide revision history from my editor.",
+      "attribution": "likely_ai",
+      "confidence": 0.7231,
+      "content_id": "60e9e9e0-e2e4-4f23-90de-7d0f54efb737",
+      "creator_id": "creator-ai",
+      "event_id": "ce5dee24-a207-4bfe-855b-be30b6624243",
+      "event_type": "appeal_submitted",
+      "signals": [
+        {
+          "explanation": "Found 8 formulaic phrase(s), 1 balanced framing pattern(s), and 0 personal/casual marker(s).",
+          "metrics": {
+            "balanced_patterns": [
+              "while/equally"
+            ],
+            "casual_markers": [],
+            "contractions": 0,
+            "personal_markers": [],
+            "template_markers": [
+              "it is important to note",
+              "furthermore",
+              "stakeholders",
+              "paradigm shift",
+              "transformative",
+              "ethical implications",
+              "responsible deployment",
+              "various sectors"
+            ]
+          },
+          "name": "semantic_template",
+          "score": 0.9
+        },
+        {
+          "explanation": "Sentence-length uniformity is 0.53; vocabulary diversity is 0.88; expressive punctuation/casing count is 1.",
+          "metrics": {
+            "contractions": 0,
+            "expressive_punctuation_or_caps": 1,
+            "sentence_count": 3,
+            "sentence_length_cv": 0.379,
+            "sentence_length_mean": 14.333,
+            "short_text_adjusted": false,
+            "type_token_ratio": 0.884,
+            "word_count": 43
+          },
+          "name": "stylometric_uniformity",
+          "score": 0.5704
+        },
+        {
+          "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 1 formal connective occurrence(s).",
+          "metrics": {
+            "formal_connectives": 1,
+            "repeated_content_words": 0,
+            "repeated_sentence_starts": 0,
+            "repeated_trigrams": 0,
+            "repetition_density": 0.0,
+            "short_text_adjusted": false
+          },
+          "name": "predictability_repetition",
+          "score": 0.27
+        }
+      ],
+      "status": "under_review",
+      "timestamp": "2026-07-01T01:34:14.819Z",
+      "transparency_label": "AI authorship likely: Multiple writing patterns resemble AI-generated text. This is an estimate, not proof, and the creator can appeal."
+    },
+    {
+      "ai_likelihood": 0.45,
+      "appeal_reasoning": null,
+      "attribution": "uncertain",
+      "confidence": 0.55,
+      "content_id": "0e36f917-45b8-4d5a-854c-dd4f74a4cf51",
+      "creator_id": "creator-formal",
+      "event_id": "c1831248-b484-4138-b8e6-4fd28e991397",
+      "event_type": "classification",
+      "signals": [
+        {
+          "explanation": "Found 0 formulaic phrase(s), 0 balanced framing pattern(s), and 0 personal/casual marker(s).",
+          "metrics": {
+            "balanced_patterns": [],
+            "casual_markers": [],
+            "contractions": 0,
+            "personal_markers": [],
+            "template_markers": []
+          },
+          "name": "semantic_template",
+          "score": 0.42
+        },
+        {
+          "explanation": "Sentence-length uniformity is 0.68; vocabulary diversity is 0.86; expressive punctuation/casing count is 0.",
+          "metrics": {
+            "contractions": 0,
+            "expressive_punctuation_or_caps": 0,
+            "sentence_count": 2,
+            "sentence_length_cv": 0.256,
+            "sentence_length_mean": 21.5,
+            "short_text_adjusted": false,
+            "type_token_ratio": 0.86,
+            "word_count": 43
+          },
+          "name": "stylometric_uniformity",
+          "score": 0.6721
+        },
+        {
+          "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 0 formal connective occurrence(s).",
+          "metrics": {
+            "formal_connectives": 0,
+            "repeated_content_words": 0,
+            "repeated_sentence_starts": 0,
+            "repeated_trigrams": 0,
+            "repetition_density": 0.0,
+            "short_text_adjusted": false
+          },
+          "name": "predictability_repetition",
+          "score": 0.2
+        }
+      ],
+      "status": "classified",
+      "timestamp": "2026-07-01T01:34:14.818Z",
+      "transparency_label": "Authorship unclear: The available signals disagree or are not strong enough to determine whether AI was involved. Treat this work as unverified."
+    },
+    {
+      "ai_likelihood": 0.1109,
+      "appeal_reasoning": null,
+      "attribution": "likely_human",
+      "confidence": 0.8891,
+      "content_id": "8fd3baf6-73e2-4d9b-a055-00e537105491",
+      "creator_id": "creator-human",
+      "event_id": "65827201-6004-4536-807c-5c8bfb784aaa",
+      "event_type": "classification",
+      "signals": [
+        {
+          "explanation": "Found 0 formulaic phrase(s), 0 balanced framing pattern(s), and 9 personal/casual marker(s).",
+          "metrics": {
+            "balanced_patterns": [],
+            "casual_markers": [
+              "ok so",
+              "way too",
+              "honestly?"
+            ],
+            "contractions": 1,
+            "personal_markers": [
+              "i",
+              "my",
+              "me",
+              "honestly",
+              "my friend",
+              "downtown"
+            ],
+            "template_markers": []
+          },
+          "name": "semantic_template",
+          "score": 0.0
+        },
+        {
+          "explanation": "Sentence-length uniformity is 0.24; vocabulary diversity is 0.87; expressive punctuation/casing count is 2.",
+          "metrics": {
+            "contractions": 1,
+            "expressive_punctuation_or_caps": 2,
+            "sentence_count": 5,
+            "sentence_length_cv": 0.611,
+            "sentence_length_mean": 11,
+            "short_text_adjusted": false,
+            "type_token_ratio": 0.873,
+            "word_count": 55
+          },
+          "name": "stylometric_uniformity",
+          "score": 0.3235
+        },
+        {
+          "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 0 formal connective occurrence(s).",
+          "metrics": {
+            "formal_connectives": 0,
+            "repeated_content_words": 0,
+            "repeated_sentence_starts": 0,
+            "repeated_trigrams": 0,
+            "repetition_density": 0.0,
+            "short_text_adjusted": false
+          },
+          "name": "predictability_repetition",
+          "score": 0.2
+        }
+      ],
+      "status": "classified",
+      "timestamp": "2026-07-01T01:34:14.817Z",
+      "transparency_label": "Human authorship likely: The writing shows varied, personal patterns more often associated with human work. This is an estimate, not proof."
+    },
+    {
+      "ai_likelihood": 0.7231,
+      "appeal_reasoning": null,
+      "attribution": "likely_ai",
+      "confidence": 0.7231,
+      "content_id": "60e9e9e0-e2e4-4f23-90de-7d0f54efb737",
+      "creator_id": "creator-ai",
+      "event_id": "b3eeceb3-98db-4a3e-a7f4-f9080e2623b7",
+      "event_type": "classification",
+      "signals": [
+        {
+          "explanation": "Found 8 formulaic phrase(s), 1 balanced framing pattern(s), and 0 personal/casual marker(s).",
+          "metrics": {
+            "balanced_patterns": [
+              "while/equally"
+            ],
+            "casual_markers": [],
+            "contractions": 0,
+            "personal_markers": [],
+            "template_markers": [
+              "it is important to note",
+              "furthermore",
+              "stakeholders",
+              "paradigm shift",
+              "transformative",
+              "ethical implications",
+              "responsible deployment",
+              "various sectors"
+            ]
+          },
+          "name": "semantic_template",
+          "score": 0.9
+        },
+        {
+          "explanation": "Sentence-length uniformity is 0.53; vocabulary diversity is 0.88; expressive punctuation/casing count is 1.",
+          "metrics": {
+            "contractions": 0,
+            "expressive_punctuation_or_caps": 1,
+            "sentence_count": 3,
+            "sentence_length_cv": 0.379,
+            "sentence_length_mean": 14.333,
+            "short_text_adjusted": false,
+            "type_token_ratio": 0.884,
+            "word_count": 43
+          },
+          "name": "stylometric_uniformity",
+          "score": 0.5704
+        },
+        {
+          "explanation": "Found 0 repeated sentence opening(s), 0 repeated trigram(s), and 1 formal connective occurrence(s).",
+          "metrics": {
+            "formal_connectives": 1,
+            "repeated_content_words": 0,
+            "repeated_sentence_starts": 0,
+            "repeated_trigrams": 0,
+            "repetition_density": 0.0,
+            "short_text_adjusted": false
+          },
+          "name": "predictability_repetition",
+          "score": 0.27
+        }
+      ],
+      "status": "classified",
+      "timestamp": "2026-07-01T01:34:14.816Z",
+      "transparency_label": "AI authorship likely: Multiple writing patterns resemble AI-generated text. This is an estimate, not proof, and the creator can appeal."
+    }
+  ]
+}

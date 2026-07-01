@@ -1,0 +1,60 @@
+{
+  "configured_limits": "10 per minute;100 per day",
+  "attempts": [
+    {
+      "attempt": 1,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 2,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 3,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 4,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 5,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 6,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 7,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 8,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 9,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 10,
+      "http_status": 201,
+      "error": null
+    },
+    {
+      "attempt": 11,
+      "http_status": 429,
+      "error": "rate_limit_exceeded"
+    }
+  ]
+}
